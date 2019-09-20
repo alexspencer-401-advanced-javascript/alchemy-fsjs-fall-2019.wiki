@@ -17,5 +17,8 @@
 ### Material(s): https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d
 
 #### More about linked lists: 
-- Linked lists are linear data structures, simply meaning they are navigated sequentially and in order. f
+- Linked lists are linear data structures, simply meaning they are navigated sequentially and in order. 
 - In many ways, linked lists and arrays are similar. But there are some key differences to consider as well. 
+    * The difference? _Memory_
+    * Arrays use memory in that each item of the array takes up one unit of memory, all stored. On the contrary, linked lists are stored node by node, individually, which means they can be stored anywhere! They are memory that can be _scattered_. 
+    * Arrays are also considered static data structures, whereby linked lists are dynamic data structures. 
