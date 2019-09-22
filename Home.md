@@ -7,3 +7,4 @@ Welcome to the alchemy-fsjs-fall-2019 wiki!
 - [Read: Class 05 | Alex Spencer](https://github.com/alexspencer-401-advanced-javascript/alchemy-fsjs-fall-2019/wiki/Read:-Class-05-%7C-Alex-Spencer)
 - [Read: Class 06 | Alex Spencer](https://github.com/alexspencer-401-advanced-javascript/alchemy-fsjs-fall-2019/wiki/Read:-Class-06-%7C-Alex-Spencer)
 - [Read: Class 07 | Alex Spencer](https://github.com/alexspencer-401-advanced-javascript/alchemy-fsjs-fall-2019/wiki/Read:-Class-07-%7C-Alex-Spencer)
+- [Read: Class 08 (Part 1) | Alex Spencer](https://github.com/alexspencer-401-advanced-javascript/alchemy-fsjs-fall-2019/wiki/Read:-Class-08-(Part-1)-%7C-Alex-Spencer)
