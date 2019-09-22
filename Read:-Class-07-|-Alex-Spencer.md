@@ -1,4 +1,4 @@
-# Read: Class 06 | Alex Spencer
+# Read: Class 07 | Alex Spencer
 
 ## Article 1: HTTP: The Protocol Every Web Developer Must Know - Part 1
 
