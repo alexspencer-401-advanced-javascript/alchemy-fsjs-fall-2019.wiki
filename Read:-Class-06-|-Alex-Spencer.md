@@ -1,4 +1,4 @@
-# Read: Class 06 (Prep: Engineering Topics) | Alex Spencer
+# Read: Class 06 | Alex Spencer
 
 ## Article 1: How to Solve Programming Problems
 
