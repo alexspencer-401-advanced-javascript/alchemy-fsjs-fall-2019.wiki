@@ -23,3 +23,12 @@
    * Use this object to send back JSON data, render a template, etc. 
    * `res.[anything]` returns that specific thing. There are many methods. For example, there is res.send, and what we have used most is the res.json. Then that provides json. 
 - req is an object containing information about the HTTP request that raised the event. In response to req, you use res to send back the desired HTTP response.
+
+## Article: Using middleware
+
+### Material(s): https://expressjs.com/en/guide/using-middleware.html
+
+#### Express.js: 
+
+- An express application is basically a series of middleware function calls. 
+- "Middleware functions are functions that have access to the request object (req), the response object (res), and the next middleware function in the application’s request-response cycle. The next middleware function is commonly denoted by a variable named next."
